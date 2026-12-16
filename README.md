@@ -19,9 +19,6 @@ learned finite-volume fluxes and graph neural solvers, so that their updates can
 larger steps while keeping shocks sharp. I also work on quantitative lung imaging, linking
 CT- and EIT-derived measures of airways, ventilation and vessels to clinical outcomes in asthma.
 
-I keep claims tied to evidence: conservation, stability and accuracy are separate questions,
-and I report which ones a result does and does not answer.
-
 ## Research
 
 <table>
@@ -45,8 +42,8 @@ helps, and why the edge representation decides it.
 <td width="50%" valign="top">
 
 **Mechanism and interpretability**<br>
-What learned fluxes actually compute: how arriving states move a shock, and why
-attention weights are not the same as physical influence.
+Diagnostics and interventions that test what a learned flux relies on: whether its
+attention tracks physical transport, and what breaks when transport scale is removed.
 
 </td>
 <td width="50%" valign="top">
@@ -59,8 +56,8 @@ severity, lung function decline and symptoms.
 </tr>
 </table>
 
-**Next:** conservative graph updates, coupled hyperbolic systems and multidimensional flows,
-toward learned surrogates that engineering and biomedical simulation can rely on.
+**Open directions:** conservative graph updates, coupled hyperbolic systems and fully
+multidimensional flows.
 
 ## Publications
 
@@ -95,15 +92,6 @@ toward learned surrogates that engineering and biomedical simulation can rely on
   Respiratory Medicine, 2024. [[doi](https://doi.org/10.1016/j.rmed.2024.107598)]
 
 <sub>Full list on [Google Scholar](https://scholar.google.com/citations?user=HTjJ7FwAAAAJ).</sub>
-
-## Research code
-
-**[Linking State Transport to Shock Motion](https://github.com/Jinyoung-Jeong/attention-shock-capturing)**<br>
-How do arriving states change a shock's motion? A frozen conservative learned flux, used as an
-observable calculation for rarefaction–shock interaction in 1D inviscid Burgers (manuscript in
-preparation). Includes the earlier benchmark release with a reproduction guide.<br>
-[Research page](https://jinyoung-jeong.github.io/attention-shock-capturing/) ·
-[Code](https://github.com/Jinyoung-Jeong/attention-shock-capturing)
 
 ## Experience
 
