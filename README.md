@@ -51,8 +51,8 @@ it selects, and how that relates to wave transport and shock motion.
 <td width="50%" valign="top">
 
 **Open directions**<br>
-Hyperbolic systems beyond the shallow-water tests, fully multidimensional flows, and graph
-updates that are conservative by construction.
+Compressible Euler flows with several characteristic families, viscous shock interactions,
+and graph updates that are conservative by construction.
 
 </td>
 </tr>
@@ -65,10 +65,11 @@ updates that are conservative by construction.
 - **J. Jeong**, J. B. Choi, X. Cheng, H. S. Udaykumar, S. Choi, S. S. Baek.
   *Linking State Transport to Shock Motion Using a Conservative Learned Flux.* Under review, 2026.
   [[research page](https://jinyoung-jeong.github.io/attention-shock-capturing/)] [[code](https://github.com/Jinyoung-Jeong/attention-shock-capturing)]<br>
-  Explains a learned solver's shock motion in physical terms. States carried along
-  characteristics set the states on either side of the shock, and the Rankine–Hugoniot
-  relation turns them into its speed; this reference separates what attention selects from
-  what actually moves the shock.
+  Asks how the surrounding states that reach a shock change its motion, in rarefaction–shock
+  interactions of the Burgers equation. Characteristics and the Rankine–Hugoniot relation give
+  the physical link from arriving states to the states beside the front and its speed; a
+  conservative learned flux, whose aggregation of surrounding information can be observed and
+  modified, is the instrument for tracing that link.
 
 **Preprints**
 
@@ -76,16 +77,18 @@ updates that are conservative by construction.
   *Courant–Friedrichs–Lewy-aware edge design for graph neural solvers of hyperbolic transport.*
   arXiv:2610.33769, 2026.
   [[arXiv](https://arxiv.org/abs/2610.33769)] [[code](https://github.com/Jinyoung-Jeong/hyperbolic-gnn)]<br>
-  Makes the transport scale explicit in graph neural solvers. Each edge receives a local CFL
-  number, the distance information travels along it in one time step measured in edge lengths,
-  and the edge design determines whether the network can use it.
+  Asks when graph neural solvers can use the CFL number. Each directed edge carries a local CFL
+  value, the transport over one time step in units of edge length, and it helps when the edge
+  representation separates interaction direction from spatial scale, so that each value
+  conditions the interaction it was computed for; organizing the same information matters more
+  than adding features.
 - **J. Jeong**, J. B. Choi, X. Cheng, H. S. Udaykumar, S. Choi, S. S. Baek.
   *Attention Is All You Need (to Avoid Spurious Oscillations).* arXiv:2609.13531, 2026.
   [[arXiv](https://arxiv.org/abs/2609.13531)] [[code](https://github.com/Jinyoung-Jeong/attention-shock-capturing)]<br>
-  Treats attention as a learnable stencil for the numerical flux of a conservative finite-volume
-  scheme. Conditioned on the CFL number, the flux draws on upstream cells according to how far
-  information travels in one time step, so that large steps can carry shocks without spurious
-  oscillations.
+  Learns a time-averaged numerical flux for large-time-step shock capturing in a conservative
+  finite-volume scheme. Multi-head attention acts as a learnable information stencil:
+  conditioned on the local Courant number, it selects the upstream information a step must
+  transport, so one update can carry a shock across several cells without spurious oscillations.
 
 **Journal articles**
 
