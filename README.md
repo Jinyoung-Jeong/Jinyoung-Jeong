@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Jinyoung Jeong — Neural and numerical methods for fluid PDEs, built around how far information travels. An animated wave steepens into a shock under a conservation law." src="assets/banner-light.svg" width="100%">
+  <img alt="Jinyoung Jeong — Neural and numerical methods for fluid dynamics: learned solvers built on the principles of CFD. An animated wave steepens into a shock under a conservation law." src="assets/banner-light.svg" width="100%">
 </picture>
 
 <p>
@@ -12,13 +12,13 @@
 I'm a Ph.D. student in Mechanical Engineering at Kyungpook National University (KNU) and a
 visiting scholar at the University of Virginia, with a B.S. in Physics from KNU.
 
-I work where numerical methods meet machine learning for fluid PDEs. My research starts from
-a simple question: does a learned solver know how far information travels in one time step?
-Classical schemes build this in through the CFL condition; learned solvers usually leave it
-implicit. I make that transport scale explicit, in conservative attention fluxes for
-finite-volume schemes and in edge features for graph neural solvers, so that learned updates
-can take larger time steps while keeping shocks sharp. I then test what these models actually
-rely on, down to how the states they carry decide where a shock goes.
+I work on scientific machine learning for fluid flows, where computational fluid dynamics
+(CFD), numerical analysis and deep learning meet. My goal is to build learned solvers for fluid
+PDEs that are efficient and can still be trusted. Rather than treating the network as a black
+box, I build in the principles that numerical methods rely on, such as conservation and the
+finite speed at which information travels, using architectures like attention and graph neural
+networks. I also study what these models actually learn, so that their behavior can be explained
+in physical terms.
 
 ## Research
 
@@ -26,32 +26,33 @@ rely on, down to how the states they carry decide where a shock goes.
 <tr>
 <td width="50%" valign="top">
 
-**Transport-aware learned solvers**<br>
-Conservative finite-volume schemes whose face flux is learned with CFL-conditioned
-attention, moving shocks across several cells in a single update.
+**Learned numerical methods**<br>
+Neural components inside classical numerical schemes. In a conservative finite-volume
+solver, for example, a learned face flux keeps shocks sharp at time steps where one-stage
+classical schemes fail.
 
 </td>
 <td width="50%" valign="top">
 
-**Graph neural solvers**<br>
-Edge design for GNN simulators of hyperbolic PDEs: when an edge-local CFL signal
-helps, and why the edge representation decides it.
+**Graph neural simulators**<br>
+Message-passing solvers on graphs and meshes, and how their edges should encode physical
+propagation: direction, spatial scale and the local CFL number.
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**Mechanism and interpretability**<br>
-What a learned flux actually computes: whether its attention tracks physical transport,
-and how arriving states change a shock's motion. Attention describes selection, not
-physical influence.
+**Interpreting learned solvers**<br>
+Explaining what a trained solver computes in the language of the flow: which information
+it selects, and how that relates to wave transport and shock motion.
 
 </td>
 <td width="50%" valign="top">
 
 **Open directions**<br>
-Conservative graph updates, coupled hyperbolic systems and fully multidimensional flows.
+Coupled hyperbolic systems such as the Euler equations, fully multidimensional flows, and
+graph updates that are conservative by construction.
 
 </td>
 </tr>
