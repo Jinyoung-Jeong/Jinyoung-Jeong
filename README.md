@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Jinyoung Jeong — Neural and numerical methods for fluid PDEs, and quantitative imaging of the lung. An animated wave steepens into a shock under a conservation law." src="assets/banner-light.svg" width="100%">
+  <img alt="Jinyoung Jeong — Neural and numerical methods for fluid PDEs, built around how far information travels. An animated wave steepens into a shock under a conservation law." src="assets/banner-light.svg" width="100%">
 </picture>
 
 <p>
@@ -9,15 +9,16 @@
   <a href="https://www.linkedin.com/in/jino-jeong-199b0933b"><img alt="LinkedIn" src="assets/link-linkedin.svg" height="32"></a>
 </p>
 
-I'm a Ph.D. student in Mechanical Engineering at Kyungpook National University (KNU),
-currently a visiting scholar at the University of Virginia, with a B.S. in Physics from KNU.
+I'm a Ph.D. student in Mechanical Engineering at Kyungpook National University (KNU) and a
+visiting scholar at the University of Virginia, with a B.S. in Physics from KNU.
 
-My research asks how information moves through physical systems, and how to make machine
-learning respect it. For learned PDE solvers, that means making the transport scale explicit:
-a model should know how far information travels in one time step. I build that idea into
-learned finite-volume fluxes and graph neural solvers, so that their updates can take
-larger steps while keeping shocks sharp. I also work on quantitative lung imaging, linking
-CT- and EIT-derived measures of airways, ventilation and vessels to clinical outcomes in asthma.
+I work where numerical methods meet machine learning for fluid PDEs. My research starts from
+a simple question: does a learned solver know how far information travels in one time step?
+Classical schemes build this in through the CFL condition; learned solvers usually leave it
+implicit. I make that transport scale explicit, in conservative attention fluxes for
+finite-volume schemes and in edge features for graph neural solvers, so that learned updates
+can take larger time steps while keeping shocks sharp. I then test what these models actually
+rely on, down to how the states they carry decide where a shock goes.
 
 ## Research
 
@@ -42,24 +43,29 @@ helps, and why the edge representation decides it.
 <td width="50%" valign="top">
 
 **Mechanism and interpretability**<br>
-Diagnostics and interventions that test what a learned flux relies on: whether its
-attention tracks physical transport, and what breaks when transport scale is removed.
+What a learned flux actually computes: whether its attention tracks physical transport,
+and how arriving states change a shock's motion. Attention describes selection, not
+physical influence.
 
 </td>
 <td width="50%" valign="top">
 
-**Quantitative lung imaging**<br>
-CT- and EIT-derived airway, parenchymal and vascular metrics as markers of asthma
-severity, lung function decline and symptoms.
+**Open directions**<br>
+Conservative graph updates, coupled hyperbolic systems and fully multidimensional flows.
 
 </td>
 </tr>
 </table>
 
-**Open directions:** conservative graph updates, coupled hyperbolic systems and fully
-multidimensional flows.
-
 ## Publications
+
+**Under review**
+
+- **J. Jeong**, et al.
+  *Linking State Transport to Shock Motion Using a Conservative Learned Flux.* Under review, 2026.
+  [[research page](https://jinyoung-jeong.github.io/attention-shock-capturing/)] [[code](https://github.com/Jinyoung-Jeong/attention-shock-capturing)]<br>
+  In rarefaction–shock interaction, shock travel computed from the transported adjacent states
+  agrees with the learned solution to within 1.2% in a representative case.
 
 **Preprints**
 
@@ -74,7 +80,7 @@ multidimensional flows.
   At a 4× larger time step, single-stage learned updates keep shocks sharp where one-stage
   classical schemes fail, and the attention's reach tracks physical transport (r = 0.97).
 
-**Journal articles** · quantitative lung imaging
+**Journal articles**
 
 - H. Kim, S. Kim, S. R. Kim, K. J. Chae, J.-S. Yoo, **J. Jeong**, et al.
   *Expiratory pulmonary vascular retention on computed tomography as a marker of asthma severity.*
@@ -96,14 +102,14 @@ multidimensional flows.
 ## Experience
 
 - **Visiting Scholar**, University of Virginia · Jan 2026 – Jan 2027
-- **Industrial field training**, Hyundai Robotics
+- **Industrial field training**, Hyundai Robotics (now HD Hyundai Robotics)
 
 ## Honors and grants
 
-- **Excellent Paper Award**, Korean Society of Mechanical Engineers (KSME)
-- **Encouragement Award**, LG Future Home Tech
-- **BK21 Outstanding Graduate Student** (×2)
-- **BK21 International Joint Research Training Grant** for outstanding graduate students
+- **Best Paper Award**, Korean Society of Mechanical Engineers (KSME)
+- **Encouragement Award**, KSME–LG Electronics Future Home Tech Challenge
+- **BK21 FOUR Outstanding Graduate Student Award** (×2)
+- **BK21 FOUR overseas research training grant** for outstanding graduate students, National Research Foundation of Korea
 
 <details>
 <summary><b>Conference presentations</b></summary>
@@ -130,7 +136,7 @@ multidimensional flows.
 
 ## Toolbox
 
-**Methods:** finite-volume and shock-capturing schemes · CFD · PDE modeling · scientific ML · graph neural networks · PINNs · quantitative CT and EIT analysis<br>
+**Methods:** finite-volume and shock-capturing schemes · CFD · PDE modeling · scientific ML · graph neural networks · PINNs<br>
 **Tools:** Python · PyTorch · OpenFOAM · Linux
 
 ---
