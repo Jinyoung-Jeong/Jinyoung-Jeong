@@ -35,8 +35,8 @@ classical schemes fail.
 <td width="50%" valign="top">
 
 **Graph neural simulators**<br>
-Message-passing solvers on graphs and meshes, and how their edges should encode physical
-propagation: direction, spatial scale and the local CFL number.
+Message-passing solvers on unstructured point clouds, and how their edges should encode
+physical propagation: direction, spatial scale and the local CFL number.
 
 </td>
 </tr>
@@ -51,8 +51,8 @@ it selects, and how that relates to wave transport and shock motion.
 <td width="50%" valign="top">
 
 **Open directions**<br>
-Coupled hyperbolic systems such as the Euler equations, fully multidimensional flows, and
-graph updates that are conservative by construction.
+Hyperbolic systems beyond the shallow-water tests, fully multidimensional flows, and graph
+updates that are conservative by construction.
 
 </td>
 </tr>
@@ -62,7 +62,7 @@ graph updates that are conservative by construction.
 
 **Under review**
 
-- **J. Jeong**, et al.
+- **J. Jeong**, J. B. Choi, X. Cheng, H. S. Udaykumar, S. Choi, S. S. Baek.
   *Linking State Transport to Shock Motion Using a Conservative Learned Flux.* Under review, 2026.
   [[research page](https://jinyoung-jeong.github.io/attention-shock-capturing/)] [[code](https://github.com/Jinyoung-Jeong/attention-shock-capturing)]<br>
   In rarefaction–shock interaction, shock travel computed from the transported adjacent states
@@ -72,9 +72,10 @@ graph updates that are conservative by construction.
 
 - **J. Jeong**, J. B. Choi, X. Cheng, H. S. Udaykumar, S. Choi, S. S. Baek.
   *CFL-aware edge design for graph neural solvers of hyperbolic transport.* arXiv:2610.33769, 2026.
-  [[arXiv](https://arxiv.org/abs/2610.33769)]<br>
-  An edge-local CFL signal cuts final-step rollout error by 10–14% when edges already separate
-  direction from spatial scale, and the gain grows with the time step.
+  [[arXiv](https://arxiv.org/abs/2610.33769)] [[code](https://github.com/Jinyoung-Jeong/hyperbolic-gnn)]<br>
+  On scalar Burgers, an edge-local CFL signal cuts final-step rollout error by 10–14% when edges
+  separate direction from spatial scale, and the gain grows with the time step; on coupled
+  shallow water, the reduction is 55%.
 - **J. Jeong**, J. B. Choi, X. Cheng, H. S. Udaykumar, S. Choi, S. S. Baek.
   *Attention Is All You Need (to Avoid Spurious Oscillations).* arXiv:2609.13531, 2026.
   [[arXiv](https://arxiv.org/abs/2609.13531)] [[code](https://github.com/Jinyoung-Jeong/attention-shock-capturing)]<br>
