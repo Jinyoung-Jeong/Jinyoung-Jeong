@@ -101,13 +101,13 @@ Conservative graph updates, coupled hyperbolic systems and fully multidimensiona
 
 ## Experience
 
-- **Visiting Scholar**, University of Virginia · Jan 2026 – Jan 2027
+- **Visiting Scholar**, University of Virginia · Jan 2026 – Jan 2027, supported by the BK21 FOUR overseas training grant
 - **Industrial field training**, Hyundai Robotics (now HD Hyundai Robotics)
 
 ## Honors and grants
 
-- **Best Paper Award**, Korean Society of Mechanical Engineers (KSME)
-- **Encouragement Award**, KSME–LG Electronics Future Home Tech Challenge
+- **Encouragement Award**, 4th KSME–LG Future Home Tech Challenge (KSME and LG Electronics) · Nov 2025
+- **Best Paper Award**, Korean Society of Mechanical Engineers (KSME) · 2024
 - **BK21 FOUR Outstanding Graduate Student Award** (×2)
 - **BK21 FOUR overseas research training grant** for outstanding graduate students, National Research Foundation of Korea
 
@@ -115,7 +115,7 @@ Conservative graph updates, coupled hyperbolic systems and fully multidimensiona
 <summary><b>Conference presentations</b></summary>
 
 - KSME Spring Conference 2023
-- KSME Conference 2024
+- KSME Annual Meeting 2024
 - Korean Society of Imaging Informatics in Medicine (KSIIM) 2024
 - American Thoracic Society (ATS) International Conference 2025
 - Korean Society of Artificial Intelligence in Medicine (KoSAIM) 2025
@@ -125,12 +125,12 @@ Conservative graph updates, coupled hyperbolic systems and fully multidimensiona
 <details>
 <summary><b>Training</b></summary>
 
-- KSME 1st AI Short Course, 2023
-- KSME Advanced AI Short Course, 2024
-- KSME Physics-Informed AI Short Course, 2024
-- KSME Fluids Engineering Division Summer Short Course and Workshop, 2025
-- AI Summer School, Mechanical AI Research Group (기계인공지능연구회), 2025
-- HuStar program, Kyungpook National University
+- **Summer Short Course and Workshop**, KSME Fluids Engineering Division · Jul 2025
+- **AI Summer School**, KSME Mechanical AI Research Group · Jul 2025, Ajou University
+- **Advanced AI Short Course**, KSME Mechanical AI Research Group · Jul 2024, Sookmyung Women's University
+- **Physics-Informed AI Workshop** (Scientific Machine Learning), KSME Mechanical AI Research Group · Jan 2024, Jeju
+- **1st AI Short Course of 2023**, KSME · Jan 2023, Kongju National University
+- **HuStar talent development program** (Daegu–Gyeongbuk), Kyungpook National University
 
 </details>
 
