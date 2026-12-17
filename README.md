@@ -128,7 +128,7 @@ Conservative graph updates, coupled hyperbolic systems and fully multidimensiona
 - **Summer Short Course and Workshop**, KSME Fluids Engineering Division · Jul 2025
 - **AI Summer School**, KSME Mechanical AI Research Group · Jul 2025, Ajou University
 - **Advanced AI Short Course**, KSME Mechanical AI Research Group · Jul 2024, Sookmyung Women's University
-- **Physics-Informed AI Workshop** (Scientific Machine Learning), KSME Mechanical AI Research Group · Jan 2024, Jeju
+- **Scientific Machine Learning Workshop** (Physics-Informed AI), KSME Mechanical AI Research Group · Jan 2024, KAIST
 - **1st AI Short Course of 2023**, KSME · Jan 2023, Kongju National University
 - **HuStar talent development program** (Daegu–Gyeongbuk), Kyungpook National University
 
