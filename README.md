@@ -51,8 +51,8 @@ it selects, and how that relates to wave transport and shock motion.
 <td width="50%" valign="top">
 
 **Open directions**<br>
-Compressible Euler flows with several characteristic families, viscous shock interactions,
-and graph updates that are conservative by construction.
+Fully coupled multidimensional systems such as compressible Euler flows, together with
+viscous shock interactions and graph updates that are conservative by construction.
 
 </td>
 </tr>
@@ -85,10 +85,10 @@ and graph updates that are conservative by construction.
 - **J. Jeong**, J. B. Choi, X. Cheng, H. S. Udaykumar, S. Choi, S. S. Baek.
   *Attention Is All You Need (to Avoid Spurious Oscillations).* arXiv:2609.13531, 2026.
   [[arXiv](https://arxiv.org/abs/2609.13531)] [[code](https://github.com/Jinyoung-Jeong/attention-shock-capturing)]<br>
-  Learns a time-averaged numerical flux for large-time-step shock capturing in a conservative
-  finite-volume scheme. Multi-head attention acts as a learnable information stencil:
-  conditioned on the local Courant number, it selects the upstream information a step must
-  transport, so one update can carry a shock across several cells without spurious oscillations.
+  Asks whether a conservative, fixed-grid explicit update can move a shock across several cells
+  in one step without breaking it. Conservation is fixed by the shared face flux, the CFL number
+  supplies how far information must travel, and multi-head attention, acting as a learnable
+  information stencil, selects which upstream information to use.
 
 **Journal articles**
 
