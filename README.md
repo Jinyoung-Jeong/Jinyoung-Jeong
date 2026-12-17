@@ -106,19 +106,19 @@ Conservative graph updates, coupled hyperbolic systems and fully multidimensiona
 
 ## Honors and grants
 
+- **BK21 FOUR overseas research training grant** for outstanding graduate students, National Research Foundation of Korea · 2026–2027
 - **Encouragement Award**, 4th KSME–LG Future Home Tech Challenge (KSME and LG Electronics) · Nov 2025
 - **Best Paper Award**, Korean Society of Mechanical Engineers (KSME) · 2024
 - **BK21 FOUR Outstanding Graduate Student Award** (×2)
-- **BK21 FOUR overseas research training grant** for outstanding graduate students, National Research Foundation of Korea
 
 <details>
 <summary><b>Conference presentations</b></summary>
 
-- KSME Spring Conference 2023
+- Korean Society of Artificial Intelligence in Medicine (KoSAIM) 2025
+- American Thoracic Society (ATS) International Conference 2025
 - KSME Annual Meeting 2024
 - Korean Society of Imaging Informatics in Medicine (KSIIM) 2024
-- American Thoracic Society (ATS) International Conference 2025
-- Korean Society of Artificial Intelligence in Medicine (KoSAIM) 2025
+- KSME Spring Conference 2023
 
 </details>
 
