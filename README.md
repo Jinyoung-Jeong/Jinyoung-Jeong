@@ -28,8 +28,8 @@ in physical terms.
 
 **Learned numerical methods**<br>
 Neural components inside classical numerical schemes. In a conservative finite-volume
-solver, for example, a learned face flux keeps shocks sharp at time steps where one-stage
-classical schemes fail.
+solver, for example, the face flux is learned with attention whose reach adapts to the
+time step.
 
 </td>
 <td width="50%" valign="top">
@@ -65,22 +65,27 @@ updates that are conservative by construction.
 - **J. Jeong**, J. B. Choi, X. Cheng, H. S. Udaykumar, S. Choi, S. S. Baek.
   *Linking State Transport to Shock Motion Using a Conservative Learned Flux.* Under review, 2026.
   [[research page](https://jinyoung-jeong.github.io/attention-shock-capturing/)] [[code](https://github.com/Jinyoung-Jeong/attention-shock-capturing)]<br>
-  In rarefaction–shock interaction, shock travel computed from the transported adjacent states
-  agrees with the learned solution to within 1.2% in a representative case.
+  Explains a learned solver's shock motion in physical terms. States carried along
+  characteristics set the states on either side of the shock, and the Rankine–Hugoniot
+  relation turns them into its speed; this reference separates what attention selects from
+  what actually moves the shock.
 
 **Preprints**
 
 - **J. Jeong**, J. B. Choi, X. Cheng, H. S. Udaykumar, S. Choi, S. S. Baek.
-  *CFL-aware edge design for graph neural solvers of hyperbolic transport.* arXiv:2610.33769, 2026.
+  *Courant–Friedrichs–Lewy-aware edge design for graph neural solvers of hyperbolic transport.*
+  arXiv:2610.33769, 2026.
   [[arXiv](https://arxiv.org/abs/2610.33769)] [[code](https://github.com/Jinyoung-Jeong/hyperbolic-gnn)]<br>
-  On scalar Burgers, an edge-local CFL signal cuts final-step rollout error by 10–14% when edges
-  separate direction from spatial scale, and the gain grows with the time step; on coupled
-  shallow water, the reduction is 55%.
+  Makes the transport scale explicit in graph neural solvers. Each edge receives a local CFL
+  number, the distance information travels along it in one time step measured in edge lengths,
+  and the edge design determines whether the network can use it.
 - **J. Jeong**, J. B. Choi, X. Cheng, H. S. Udaykumar, S. Choi, S. S. Baek.
   *Attention Is All You Need (to Avoid Spurious Oscillations).* arXiv:2609.13531, 2026.
   [[arXiv](https://arxiv.org/abs/2609.13531)] [[code](https://github.com/Jinyoung-Jeong/attention-shock-capturing)]<br>
-  At a 4× larger time step, single-stage learned updates keep shocks sharp where one-stage
-  classical schemes fail, and the attention's reach tracks physical transport (r = 0.97).
+  Treats attention as a learnable stencil for the numerical flux of a conservative finite-volume
+  scheme. Conditioned on the CFL number, the flux draws on upstream cells according to how far
+  information travels in one time step, so that large steps can carry shocks without spurious
+  oscillations.
 
 **Journal articles**
 
